@@ -1,25 +1,23 @@
 {
   "app": "Ferizy BIP",
   "packageName": "com.asdp.bip",
-  "versionCode": 20,
-  "versionName": "3.1.1",
+  "versionCode": 21,
+  "versionName": "4.0.0",
   "minVersionCode": 14,
   "mandatory": false,
-  "notes": "Rilis 3.1.1 - update APK via GitHub (ZIP berpassword) atau server web, plus perbaikan stabilitas.",
+  "notes": "Rilis 4.0.0 - Bulk Add Tiket NAMA / NIK / TGL LAHIR (09022002) dengan normalisasi otomatis.",
   "changelog": [
-    "Sumber update bisa dipilih: Git (GitHub) atau Web (bip.bangipul.my.id)",
-    "Update APK dari GitHub memakai paket ZIP berpassword",
-    "Verifikasi SHA-256 paket ZIP dan APK sebelum instalasi",
-    "Installer VPS mode Web/Git: shebang di baris pertama dan preview user_data",
-    "Versi 3.1.1 (versionCode 20)"
+    "Bulk Add Tiket format NAMA / NIK / TGL LAHIR (09022002) dengan normalisasi otomatis.",
+    "Versi 4.0.0 (versionCode 21)."
   ],
   "apk": {
-    "url": "https://raw.githubusercontent.com/bangipulproject/UPDATE/main/BIP-3.1.1-20261026.zip",
-    "size": 28427680,
-    "sha256": "2704400ef5d4adcb96508a26eb05b574d82719975fc8a9e11e08d4a3865c27f8",
-    "apkSha256": "5567e4c0a69899cec49c78b8f1d4ccdcfe8cb1d715a6a0225ebdde58a4841bb0",
+    "url": "https://raw.githubusercontent.com/bangipulproject/UPDATE/main/BIP-4.0.0-20261213.zip",
+    "size": 27748261,
+    "sha256": "4edbf7109d3578d002969d14a2b1386842f3b48ac380eab2e4156707b64b072f",
+    "apkSha256": "a17365921b25ffea29ffdbcead08f4011f40723b6a100d830947f8fde12c29fb",
     "format": "zip",
-    "name": "BIP-3.1.1-20261026.apk"
+    "name": "BIP-4.0.0-20261213.apk",
+    "archive": true
   },
   "features": {
     "monitor": {
