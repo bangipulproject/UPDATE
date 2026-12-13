@@ -1,22 +1,24 @@
 {
   "app": "Ferizy BIP",
   "packageName": "com.asdp.bip",
-  "versionCode": 21,
-  "versionName": "4.0.0",
+  "versionCode": 22,
+  "versionName": "4.1.1",
   "minVersionCode": 14,
   "mandatory": false,
-  "notes": "Rilis 4.0.0 - Bulk Add Tiket NAMA / NIK / TGL LAHIR (09022002) dengan normalisasi otomatis.",
+  "notes": "Rilis 4.1.1 - perbaikan bulk input NAMA / NIK / TGL LAHIR dan PLAT / NAMA / NIK / TGL LAHIR.",
   "changelog": [
-    "Bulk Add Tiket format NAMA / NIK / TGL LAHIR (09022002) dengan normalisasi otomatis.",
-    "Versi 4.0.0 (versionCode 21)."
+    "NIK diisi NIK asli (bukan tanggal lahir) untuk format NIK.",
+    "Dukungan PLAT / NAMA / NIK / TGL LAHIR.",
+    "Format lama NAMA dan PLAT / NAMA tetap sama.",
+    "Versi 4.1.1 (versionCode 22)."
   ],
   "apk": {
-    "url": "https://raw.githubusercontent.com/bangipulproject/UPDATE/main/BIP-4.0.0-20261213.zip",
-    "size": 27748261,
-    "sha256": "4edbf7109d3578d002969d14a2b1386842f3b48ac380eab2e4156707b64b072f",
-    "apkSha256": "a17365921b25ffea29ffdbcead08f4011f40723b6a100d830947f8fde12c29fb",
+    "url": "https://raw.githubusercontent.com/bangipulproject/UPDATE/main/BIP-4.1.1-20261213.zip",
+    "size": 27746365,
+    "sha256": "13c088be0bf1542be5186e6ffeb3e057e600909f5584de00446ee3ea07efea30",
+    "apkSha256": "9389832d1ee728261538e54f4bb3a395a0d012395a3f6505d428d033124fc835",
     "format": "zip",
-    "name": "BIP-4.0.0-20261213.apk",
+    "name": "BIP-4.1.1-20261213.apk",
     "archive": true
   },
   "features": {
