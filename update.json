@@ -10,13 +10,14 @@
     "NIK diisi NIK asli (bukan tanggal lahir) untuk format NIK.",
     "Dukungan PLAT / NAMA / NIK / TGL LAHIR.",
     "Format lama NAMA dan PLAT / NAMA tetap sama.",
+    "Fix mode install VPS DigitalOcean tidak sinkron dengan mode baru dari pengaturan/DB.",
     "Versi 4.1.1 (versionCode 22)."
   ],
   "apk": {
     "url": "https://raw.githubusercontent.com/bangipulproject/UPDATE/main/BIP-4.1.1-20261213.zip",
-    "size": 27746365,
-    "sha256": "13c088be0bf1542be5186e6ffeb3e057e600909f5584de00446ee3ea07efea30",
-    "apkSha256": "9389832d1ee728261538e54f4bb3a395a0d012395a3f6505d428d033124fc835",
+    "size": 27746451,
+    "sha256": "63b1c11843f8921d17eca160908433fc1b1ca58b12ab7890c4b37f10b43f64b0",
+    "apkSha256": "f447df7272b5e3b47f150caa94ac31c012945af4f0746dc5c70c62e7c806b9dd",
     "format": "zip",
     "name": "BIP-4.1.1-20261213.apk",
     "archive": true
