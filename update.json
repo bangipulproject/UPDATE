@@ -1,24 +1,24 @@
 {
   "app": "Ferizy BIP",
   "packageName": "com.asdp.bip",
-  "versionCode": 24,
-  "versionName": "4.3.1",
+  "versionCode": 25,
+  "versionName": "4.3.2",
   "minVersionCode": 14,
   "mandatory": false,
-  "notes": "Rilis 4.3.1 - Git only install VPS + mode oneShot embedded.",
+  "notes": "Rilis 4.3.2 - fix bulk input PLAT / NAMA / NIK / TGL LAHIR.",
   "changelog": [
-    "Hapus fitur install via URL web (asdp.bangipul.my.id), pakai Git only.",
-    "Tambah mode oneShot (embedded) dengan alur sama seperti cepat/jatwal.",
-    "Create VPS DigitalOcean sinkron mode dari DB/pengaturan.",
-    "Versi 4.3.1 (versionCode 24)."
+    "Fix bulk input PLAT / NAMA / NIK / TGL LAHIR (plat per baris terbaca, tidak perlu isi field Plat Kendaraan).",
+    "NIK tetap disimpan sebagai NIK asli (bukan tanggal lahir).",
+    "Git-only install VPS + mode oneShot embedded.",
+    "Versi 4.3.2 (versionCode 25)."
   ],
   "apk": {
-    "url": "https://raw.githubusercontent.com/bangipulproject/UPDATE/main/BIP-4.3.1-20261214.zip",
-    "size": 27732036,
-    "sha256": "1d30fdde79e963dc5bbe2e3e957d238cc54ee79210997cf3e76f9b26a6f6a4a4",
-    "apkSha256": "d692ff61380f1cfa5304230eb2f481bab8a05b097aa7b39da4af67e24aae378d",
+    "url": "https://raw.githubusercontent.com/bangipulproject/UPDATE/main/BIP-4.3.2-20261214.zip",
+    "size": 27732671,
+    "sha256": "a19c5bc038a8f8469802fb0c98975311158841dace81b736f9ec4e2ec45f2cc0",
+    "apkSha256": "08dc2341b7f9ee81fd1ebbe216b058169c5c1a039fcd14161809ab5c3dc1afe9",
     "format": "zip",
-    "name": "BIP-4.3.1-20261214.apk",
+    "name": "BIP-4.3.2-20261214.apk",
     "archive": true
   },
   "features": {
