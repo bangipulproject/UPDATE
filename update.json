@@ -1,24 +1,24 @@
 {
   "app": "Ferizy BIP",
   "packageName": "com.asdp.bip",
-  "versionCode": 23,
-  "versionName": "4.2.1",
+  "versionCode": 24,
+  "versionName": "4.3.1",
   "minVersionCode": 14,
   "mandatory": false,
-  "notes": "Rilis 4.2.1 - sinkron mode install VPS DigitalOcean dengan pengaturan/DB.",
+  "notes": "Rilis 4.3.1 - Git only install VPS + mode oneShot embedded.",
   "changelog": [
-    "Fix mode install VPS DigitalOcean tidak sinkron dengan mode baru dari pengaturan/DB.",
-    "Mode Git custom tidak lagi ditampilkan sebagai .sh (label mode dibersihkan).",
-    "Bulk Add Tiket mendukung NAMA / NIK / TGL LAHIR dan PLAT / NAMA / NIK / TGL LAHIR.",
-    "Versi 4.2.1 (versionCode 23)."
+    "Hapus fitur install via URL web (asdp.bangipul.my.id), pakai Git only.",
+    "Tambah mode oneShot (embedded) dengan alur sama seperti cepat/jatwal.",
+    "Create VPS DigitalOcean sinkron mode dari DB/pengaturan.",
+    "Versi 4.3.1 (versionCode 24)."
   ],
   "apk": {
-    "url": "https://raw.githubusercontent.com/bangipulproject/UPDATE/main/BIP-4.2.1-20261214.zip",
-    "size": 27746416,
-    "sha256": "3b2be951d345a50595ffa38d60c5ac2832c627abbf16c4956d7eaa430ab17500",
-    "apkSha256": "5dd4f355096225676294408ba752e3c00e5bdf05ffc23545eac214fd33a700c8",
+    "url": "https://raw.githubusercontent.com/bangipulproject/UPDATE/main/BIP-4.3.1-20261214.zip",
+    "size": 27732036,
+    "sha256": "1d30fdde79e963dc5bbe2e3e957d238cc54ee79210997cf3e76f9b26a6f6a4a4",
+    "apkSha256": "d692ff61380f1cfa5304230eb2f481bab8a05b097aa7b39da4af67e24aae378d",
     "format": "zip",
-    "name": "BIP-4.2.1-20261214.apk",
+    "name": "BIP-4.3.1-20261214.apk",
     "archive": true
   },
   "features": {
