@@ -1,24 +1,23 @@
 {
   "app": "Ferizy BIP",
   "packageName": "com.asdp.bip",
-  "versionCode": 25,
-  "versionName": "4.3.2",
+  "versionCode": 26,
+  "versionName": "4.3.3",
   "minVersionCode": 14,
   "mandatory": false,
-  "notes": "Rilis 4.3.2 - fix bulk input PLAT / NAMA / NIK / TGL LAHIR.",
+  "notes": "Rilis 4.3.3 - layar tetap menyala dan perbaikan bulk plat dari baris input.",
   "changelog": [
-    "Fix bulk input PLAT / NAMA / NIK / TGL LAHIR (plat per baris terbaca, tidak perlu isi field Plat Kendaraan).",
-    "NIK tetap disimpan sebagai NIK asli (bukan tanggal lahir).",
-    "Git-only install VPS + mode oneShot embedded.",
-    "Versi 4.3.2 (versionCode 25)."
+    "Layar tetap menyala saat aplikasi dibuka (no sleep).",
+    "Perbaikan bulk PLAT / NAMA / NIK / TGL LAHIR: plat diambil dari baris input.",
+    "Versi 4.3.3 (versionCode 26)."
   ],
   "apk": {
-    "url": "https://raw.githubusercontent.com/bangipulproject/UPDATE/main/BIP-4.3.2-20261214.zip",
-    "size": 27732671,
-    "sha256": "a19c5bc038a8f8469802fb0c98975311158841dace81b736f9ec4e2ec45f2cc0",
-    "apkSha256": "08dc2341b7f9ee81fd1ebbe216b058169c5c1a039fcd14161809ab5c3dc1afe9",
+    "url": "https://raw.githubusercontent.com/bangipulproject/UPDATE/main/BIP-4.3.3-20261215.zip",
+    "size": 27733932,
+    "sha256": "b344ba47d24e561b39a86ca3387201912e964bd0267f71d266905c7db582b296",
+    "apkSha256": "cf303d312d302182a7f0f4d6c6a60eff4d39a9635fd4203edbc1566fb183edb2",
     "format": "zip",
-    "name": "BIP-4.3.2-20261214.apk",
+    "name": "BIP-4.3.3-20261215.apk",
     "archive": true
   },
   "features": {
