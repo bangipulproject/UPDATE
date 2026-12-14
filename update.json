@@ -1,25 +1,23 @@
 {
   "app": "Ferizy BIP",
   "packageName": "com.asdp.bip",
-  "versionCode": 22,
-  "versionName": "4.1.1",
+  "versionCode": 23,
+  "versionName": "4.2.1",
   "minVersionCode": 14,
   "mandatory": false,
-  "notes": "Rilis 4.1.1 - perbaikan bulk input NAMA / NIK / TGL LAHIR dan PLAT / NAMA / NIK / TGL LAHIR.",
+  "notes": "Rilis 4.2.1 - sinkron mode install VPS DigitalOcean dengan pengaturan/DB.",
   "changelog": [
-    "NIK diisi NIK asli (bukan tanggal lahir) untuk format NIK.",
-    "Dukungan PLAT / NAMA / NIK / TGL LAHIR.",
-    "Format lama NAMA dan PLAT / NAMA tetap sama.",
     "Fix mode install VPS DigitalOcean tidak sinkron dengan mode baru dari pengaturan/DB.",
-    "Versi 4.1.1 (versionCode 22)."
+    "Bulk Add Tiket mendukung NAMA / NIK / TGL LAHIR dan PLAT / NAMA / NIK / TGL LAHIR.",
+    "Versi 4.2.1 (versionCode 23)."
   ],
   "apk": {
-    "url": "https://raw.githubusercontent.com/bangipulproject/UPDATE/main/BIP-4.1.1-20261213.zip",
-    "size": 27746451,
-    "sha256": "63b1c11843f8921d17eca160908433fc1b1ca58b12ab7890c4b37f10b43f64b0",
-    "apkSha256": "f447df7272b5e3b47f150caa94ac31c012945af4f0746dc5c70c62e7c806b9dd",
+    "url": "https://raw.githubusercontent.com/bangipulproject/UPDATE/main/BIP-4.2.1-20261214.zip",
+    "size": 27746734,
+    "sha256": "2d5ab5b88eb5bd190d9be062ec7e679c89bcc981968f97419ccb1bf06d6b177e",
+    "apkSha256": "11c28beff7f5f88640f726ca1cd845cd2e108ac8ad973734571e8eb00ec56621",
     "format": "zip",
-    "name": "BIP-4.1.1-20261213.apk",
+    "name": "BIP-4.2.1-20261214.apk",
     "archive": true
   },
   "features": {
