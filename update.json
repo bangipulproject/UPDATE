@@ -8,14 +8,15 @@
   "notes": "Rilis 4.2.1 - sinkron mode install VPS DigitalOcean dengan pengaturan/DB.",
   "changelog": [
     "Fix mode install VPS DigitalOcean tidak sinkron dengan mode baru dari pengaturan/DB.",
+    "Mode Git custom tidak lagi ditampilkan sebagai .sh (label mode dibersihkan).",
     "Bulk Add Tiket mendukung NAMA / NIK / TGL LAHIR dan PLAT / NAMA / NIK / TGL LAHIR.",
     "Versi 4.2.1 (versionCode 23)."
   ],
   "apk": {
     "url": "https://raw.githubusercontent.com/bangipulproject/UPDATE/main/BIP-4.2.1-20261214.zip",
-    "size": 27746734,
-    "sha256": "2d5ab5b88eb5bd190d9be062ec7e679c89bcc981968f97419ccb1bf06d6b177e",
-    "apkSha256": "11c28beff7f5f88640f726ca1cd845cd2e108ac8ad973734571e8eb00ec56621",
+    "size": 27746416,
+    "sha256": "3b2be951d345a50595ffa38d60c5ac2832c627abbf16c4956d7eaa430ab17500",
+    "apkSha256": "5dd4f355096225676294408ba752e3c00e5bdf05ffc23545eac214fd33a700c8",
     "format": "zip",
     "name": "BIP-4.2.1-20261214.apk",
     "archive": true
