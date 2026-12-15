@@ -1,23 +1,23 @@
 {
   "app": "Ferizy BIP",
   "packageName": "com.asdp.bip",
-  "versionCode": 26,
-  "versionName": "4.3.3",
+  "versionCode": 27,
+  "versionName": "4.3.4",
   "minVersionCode": 14,
   "mandatory": false,
-  "notes": "Rilis 4.3.3 - layar tetap menyala dan perbaikan bulk plat dari baris input.",
+  "notes": "Rilis 4.3.4",
   "changelog": [
-    "Layar tetap menyala saat aplikasi dibuka (no sleep).",
-    "Perbaikan bulk PLAT / NAMA / NIK / TGL LAHIR: plat diambil dari baris input.",
-    "Versi 4.3.3 (versionCode 26)."
+    "Layar tetap menyala saat aplikasi dibuka.",
+    "Perbaikan stabilitas build.",
+    "Versi 4.3.4 (versionCode 27)"
   ],
   "apk": {
-    "url": "https://raw.githubusercontent.com/bangipulproject/UPDATE/main/BIP-4.3.3-20261215.zip",
-    "size": 27733932,
-    "sha256": "b344ba47d24e561b39a86ca3387201912e964bd0267f71d266905c7db582b296",
-    "apkSha256": "cf303d312d302182a7f0f4d6c6a60eff4d39a9635fd4203edbc1566fb183edb2",
+    "url": "https://raw.githubusercontent.com/bangipulproject/UPDATE/main/BIP-4.3.4-20261215.zip",
+    "size": 27726689,
+    "sha256": "f81907e430f1dbedb8ae4aadc9abeadaec75344daefeb93076be8e1c3adbf5f2",
+    "apkSha256": "4f41a8d3d0d48bb0c201508fc0870898573b36a28abc8d2a141a27cdffc79f78",
     "format": "zip",
-    "name": "BIP-4.3.3-20261215.apk",
+    "name": "BIP-4.3.4-20261215.apk",
     "archive": true
   },
   "features": {
