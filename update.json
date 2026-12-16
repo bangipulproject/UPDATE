@@ -1,23 +1,23 @@
 {
   "app": "Ferizy BIP",
   "packageName": "com.asdp.bip",
-  "versionCode": 29,
-  "versionName": "4.5.2",
+  "versionCode": 30,
+  "versionName": "4.5.3",
   "minVersionCode": 14,
   "mandatory": false,
-  "notes": "Rilis 4.5.2",
+  "notes": "Rilis 4.5.3",
   "changelog": [
-    "Menu Logistik tampil di drawer Ferizy Panel (scrollable).",
-    "Fitur Logistik: pilih order Golongan IV Barang, auto-fill orderId, kirim /ferizy/logistic/order.",
-    "Versi 4.5.2 (versionCode 29)"
+    "Perbaikan drawer Ferizy Panel agar menu bisa diklik normal.",
+    "Menu Logistik tetap tersedia.",
+    "Versi 4.5.3 (versionCode 30)"
   ],
   "apk": {
-    "url": "https://raw.githubusercontent.com/bangipulproject/UPDATE/main/BIP-4.5.2-20261215.zip",
-    "size": 27755798,
-    "sha256": "5d5645fdf036c0ba4b022308e3e1de49b7a94b8f66b1d4280084815725d8dfe9",
-    "apkSha256": "74d386561a8e642e6364fab4e95cd3b15243466b98c9cdfe4b61c236e05a71f2",
+    "url": "https://raw.githubusercontent.com/bangipulproject/UPDATE/main/BIP-4.5.3-20261216.zip",
+    "size": 27754932,
+    "sha256": "b9089d1434e393d1b182800b2a2e7050e12d545c58deea350698e61255adc47d",
+    "apkSha256": "cf9558e8b89b5f475d0a4c94189e1ebb20e776c640ed88b23f9f2e88161af2a0",
     "format": "zip",
-    "name": "BIP-4.5.2-20261215.apk",
+    "name": "BIP-4.5.3-20261216.apk",
     "archive": true
   },
   "features": {
